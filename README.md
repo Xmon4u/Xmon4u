@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg?v=2" width="100%" alt="Hello, I’m XMON4U — I build desktop apps and automation tools." />
+  <img src="assets/profile-banner.svg?v=3" width="100%" alt="Hello, I’m XMON4U — I build desktop apps and automation tools." />
 </p>
 
 <p align="center">Developer building Windows desktop apps, browser extensions, automation tools,<br/>and open-source utilities with <b>Python, C++, and JavaScript.</b></p>
@@ -10,58 +10,40 @@
   <a href="https://t.me/xmon4u"><img src="https://img.shields.io/badge/Connect-65539b?style=for-the-badge&logo=telegram&logoColor=white" alt="Connect on Telegram" /></a>
 </p>
 
-## Building with
+### 01 / Building with
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,cpp,js,git,linux,windows&amp;theme=dark" alt="Python, C++, JavaScript, Git, Linux, and Windows" />
 </p>
 
-## Selected projects
+### 02 / Selected projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<sub>DESKTOP APP</sub><br/>
-<b><a href="https://github.com/Xmon4u/Xmon-Calculator">Xmon Calculator</a></b>
-<p>Windows standard and scientific calculator.</p>
-<sub>C++ · DirectX 11 · Dear ImGui</sub>
-</td>
-<td width="50%" valign="top">
-<sub>STREAM TOOLING</sub><br/>
-<b><a href="https://github.com/Xmon4u/OmniStream-Pro-v2">OmniStream Pro v2</a></b>
-<p>Stream downloads, multi-audio, and browser integration.</p>
-<sub>Python · C++ · JavaScript</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>AI / AUTOMATION</sub><br/>
-<b><a href="https://github.com/Xmon4u/xmon4u-agent-skills">AI Agent Skills</a></b>
-<p>Reusable workflows for security, documents, and video.</p>
-<sub>Python · Agent Skills</sub>
-</td>
-<td width="50%" valign="top">
-<sub>DESKTOP UTILITY</sub><br/>
-<b><a href="https://github.com/Xmon4u/Discord-Chat-Exporter">Discord Chat Exporter</a></b>
-<p>Read-only channel archives in TXT, JSON, and CSV.</p>
-<sub>Python · Tkinter</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<sub>MEDIA TOOL</sub><br/>
-<b><a href="https://github.com/Xmon4u/Bunny-M3U8-Converter">Bunny M3U8 Converter</a></b>
-<p>Bunny Stream playlist URL utility with a GUI and CLI.</p>
-<sub>Python · HLS / M3U8</sub>
-</td>
-<td width="50%" valign="top">
-<sub>BROWSER EXTENSION</sub><br/>
-<b><a href="https://github.com/Xmon4u/Youtube-bulk-publisher">YouTube Bulk Publisher</a></b>
-<p>YouTube Studio upload queues and draft publishing.</p>
-<sub>JavaScript · Chrome</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+<a href="https://github.com/Xmon4u/Xmon-Calculator"><img src="assets/card-calculator.svg" width="49%" alt="Xmon Calculator — Windows standard &amp; scientific calculator. C++  /  DIRECTX 11" /></a>
+<a href="https://github.com/Xmon4u/OmniStream-Pro-v2"><img src="assets/card-omnistream.svg" width="49%" alt="OmniStream Pro v2 — Stream downloads &amp; browser integration. PYTHON  /  C++  /  JAVASCRIPT" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Xmon4u/xmon4u-agent-skills"><img src="assets/card-agents.svg" width="49%" alt="AI Agent Skills — Reusable workflows for useful work. PYTHON  /  AGENT SKILLS" /></a>
+<a href="https://github.com/Xmon4u/Discord-Chat-Exporter"><img src="assets/card-discord.svg" width="49%" alt="Discord Chat Exporter — Read-only archives in TXT, JSON &amp; CSV. PYTHON  /  TKINTER" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Xmon4u/Bunny-M3U8-Converter"><img src="assets/card-bunny.svg" width="49%" alt="Bunny M3U8 Converter — Bunny Stream playlists, GUI &amp; CLI. PYTHON  /  HLS" /></a>
+<a href="https://github.com/Xmon4u/Youtube-bulk-publisher"><img src="assets/card-youtube.svg" width="49%" alt="YouTube Bulk Publisher — Upload queues &amp; draft publishing. JAVASCRIPT  /  CHROME" /></a>
+</p>
+
+<details>
+<summary><b>Project links &amp; descriptions</b></summary>
+
+- [Xmon Calculator](https://github.com/Xmon4u/Xmon-Calculator) — Windows standard & scientific calculator. C++  /  DIRECTX 11.
+- [OmniStream Pro v2](https://github.com/Xmon4u/OmniStream-Pro-v2) — Stream downloads & browser integration. PYTHON  /  C++  /  JAVASCRIPT.
+- [AI Agent Skills](https://github.com/Xmon4u/xmon4u-agent-skills) — Reusable workflows for useful work. PYTHON  /  AGENT SKILLS.
+- [Discord Chat Exporter](https://github.com/Xmon4u/Discord-Chat-Exporter) — Read-only archives in TXT, JSON & CSV. PYTHON  /  TKINTER.
+- [Bunny M3U8 Converter](https://github.com/Xmon4u/Bunny-M3U8-Converter) — Bunny Stream playlists, GUI & CLI. PYTHON  /  HLS.
+- [YouTube Bulk Publisher](https://github.com/Xmon4u/Youtube-bulk-publisher) — Upload queues & draft publishing. JAVASCRIPT  /  CHROME.
+
+</details>
 
 <p><a href="https://github.com/Xmon4u?tab=repositories&amp;type=public"><b>Explore all repositories →</b></a></p>
 
