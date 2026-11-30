@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="XMON4U — Desktop apps. Automation. Open source." />
+  <img src="assets/profile-banner.svg?v=2" width="100%" alt="Hello, I’m XMON4U — I build desktop apps and automation tools." />
 </p>
 
 <p align="center">Developer building Windows desktop apps, browser extensions, automation tools,<br/>and open-source utilities with <b>Python, C++, and JavaScript.</b></p>
