@@ -1,5 +1,5 @@
 <a href="https://xmon4u.github.io/"><picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/evening.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Xmon4u/Xmon4u/main/assets/evening.svg">
   <img width="100%" src="assets/evening.jpg" alt="XMON4U · Software developer. A black cat watches the sunset from a desk overlooking the city.">
 </picture></a>
 
@@ -37,7 +37,7 @@ Earlier versions of OmniStream include the [original downloader](https://github.
 </details>
 
 <a href="https://github.com/Xmon4u/Xmon4u/blob/main/tools/skyline.py"><picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/skyline.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/Xmon4u/Xmon4u/main/assets/skyline.svg">
   <img width="100%" src="assets/skyline-still.svg" alt="My GitHub contribution skyline for the past 16 calendar weeks. Each building is one active day. Taller buildings mean more contributions.">
 </picture></a>
 
