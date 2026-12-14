@@ -10,6 +10,17 @@
   <a href="https://t.me/xmon4u"><img src="https://img.shields.io/badge/Connect-65539b?style=for-the-badge&logo=telegram&logoColor=white" alt="Connect on Telegram" /></a>
 </p>
 
+## XMON4U projects
+
+I build tools for Windows, Android and Chrome. Start with the task you want to do.
+
+| Task | Project | What you need |
+| --- | --- | --- |
+| Use a wired keyboard and mouse over Bluetooth | [DeskRelay](https://github.com/Xmon4u/DeskRelay) | Android 9+, USB OTG, Bluetooth HID and a Windows PC |
+| Queue YouTube Shorts and publish drafts in batches | [YouTube Bulk Publisher](https://github.com/Xmon4u/Youtube-bulk-publisher) | Chrome and YouTube Studio |
+| Save authorized HLS or DASH video with multiple audio tracks | [OmniStream Pro v2](https://github.com/Xmon4u/OmniStream-Pro-v2) | Windows and FFmpeg |
+| Archive Discord channel history as TXT, JSON or CSV | [Discord Chat Exporter](https://github.com/Xmon4u/Discord-Chat-Exporter) | Python and a Discord bot with channel access |
+
 ### 01 / Building with
 
 <p>
@@ -38,7 +49,7 @@
 
 - [Xmon Calculator](https://github.com/Xmon4u/Xmon-Calculator) — Windows standard & scientific calculator. C++  /  DIRECTX 11.
 - [OmniStream Pro v2](https://github.com/Xmon4u/OmniStream-Pro-v2) — Stream downloads & browser integration. PYTHON  /  C++  /  JAVASCRIPT.
-- [AI Agent Skills](https://github.com/Xmon4u/xmon4u-agent-skills) — Reusable workflows for useful work. PYTHON  /  AGENT SKILLS.
+- [AI Agent Skills](https://github.com/Xmon4u/xmon4u-agent-skills) — Claude Code skills and Python utilities for web performance audits, frontend development and document automation.
 - [Discord Chat Exporter](https://github.com/Xmon4u/Discord-Chat-Exporter) — Read-only archives in TXT, JSON & CSV. PYTHON  /  TKINTER.
 - [Bunny M3U8 Converter](https://github.com/Xmon4u/Bunny-M3U8-Converter) — Bunny Stream playlists, GUI & CLI. PYTHON  /  HLS.
 - [YouTube Bulk Publisher](https://github.com/Xmon4u/Youtube-bulk-publisher) — Upload queues & draft publishing. JAVASCRIPT  /  CHROME.
