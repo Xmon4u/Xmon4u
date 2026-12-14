@@ -1,0 +1,48 @@
+name: Update contribution skyline
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-skyline
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.repository == 'Xmon4u/Xmon4u' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Read the contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='
+            query {
+              user(login: "Xmon4u") {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar.weeks' > "$RUNNER_TEMP/calendar.json"
+      - name: Render both motion preferences
+        run: python3 tools/skyline.py < "$RUNNER_TEMP/calendar.json"
+      - name: Save only changed artwork
+        run: |
+          git add -- assets/skyline.svg assets/skyline-still.svg
+          if git diff --cached --quiet; then
+            echo "The skyline is up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh the contribution skyline"
+          git push origin HEAD:main

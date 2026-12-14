@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="314" viewBox="0 0 640 314" role="img" aria-label="XMON Live Network">
+<style>@media(max-width:230px){.language{display:none}.project{font-size:58px;transform:translateY(31px)}.corner{display:none}}</style>
+<defs>
+<linearGradient id="sky" x2=".8" y2="1"><stop stop-color="#623d62"/><stop offset="1" stop-color="#0e142d"/></linearGradient>
+<linearGradient id="light" x2=".2" y2="1"><stop stop-color="#9e5d9a"/><stop offset="1" stop-color="#df846a"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#c5cdff" opacity=".18"/></pattern>
+</defs>
+<rect width="640" height="314" rx="20" fill="url(#sky)"/><rect width="640" height="314" rx="20" fill="url(#grid)"/>
+<g fill="#ffbc96"><path transform="translate(90 128)" d="M-10 0Q0 -1 0 -10 1 0 10 0 0 1 0 10-1 0-10 0Z"/><circle cx="183" cy="175" r="2" opacity=".64"/><circle cx="577" cy="71" r="2" opacity=".64"/><circle cx="460" cy="37" r="2" opacity=".64"/><circle cx="112" cy="183" r="2" opacity=".64"/><path transform="translate(520 174)" d="M-10 0Q0 -1 0 -10 1 0 10 0 0 1 0 10-1 0-10 0Z"/><circle cx="254" cy="28" r="2" opacity=".64"/><circle cx="340" cy="52" r="2" opacity=".64"/><circle cx="539" cy="121" r="2" opacity=".64"/><circle cx="485" cy="133" r="2" opacity=".64"/><path transform="translate(205 87)" d="M-10 0Q0 -1 0 -10 1 0 10 0 0 1 0 10-1 0-10 0Z"/><circle cx="127" cy="102" r="2" opacity=".64"/><circle cx="370" cy="191" r="2" opacity=".64"/><circle cx="481" cy="172" r="2" opacity=".64"/><circle cx="610" cy="151" r="2" opacity=".64"/><path transform="translate(282 194)" d="M-10 0Q0 -1 0 -10 1 0 10 0 0 1 0 10-1 0-10 0Z"/><circle cx="300" cy="43" r="2" opacity=".64"/></g>
+<g stroke="#ffbc96" opacity=".28" fill="none" stroke-width="1.5"><ellipse cx="320" cy="125" rx="224" ry="47" transform="rotate(-8 320 125)"/><ellipse cx="320" cy="125" rx="208" ry="39" transform="rotate(-8 320 125)"/></g>
+
+<g stroke="#fce1db" stroke-width="2.3">
+<g transform="translate(203 118) rotate(-10)"><rect x="-56" y="-41" width="112" height="82" rx="11" fill="#422f51"/><rect x="-45" y="-29" width="90" height="45" rx="3" fill="#76547e" stroke="none"/><path d="M-10 -19 10 -7 -10 6Z" fill="#ffdacc" stroke="none"/><path d="M-44 28h54M31 28h11" stroke-linecap="round" stroke-width="4"/></g><g transform="translate(435 118) rotate(10)"><rect x="-56" y="-41" width="112" height="82" rx="11" fill="#422f51"/><rect x="-45" y="-29" width="90" height="45" rx="3" fill="#76547e" stroke="none"/><path d="M-10 -19 10 -7 -10 6Z" fill="#ffdacc" stroke="none"/><path d="M-44 28h54M31 28h11" stroke-linecap="round" stroke-width="4"/></g>
+<rect x="232" y="41" width="174" height="133" rx="15" fill="#211c37"/><rect x="245" y="54" width="148" height="93" rx="8" stroke="none" fill="url(#light)"/>
+<g stroke-linecap="round" fill="none" stroke="#fff9ec" stroke-width="5.5">
+<path d="M304 86q-15 14 0 29m30-29q15 14 0 29M293 75q-26 25 0 51m52-51q26 25 0 51"/>
+<circle cx="319" cy="100" r="7" fill="#fff8ef" stroke="none"/>
+<path d="M254 160h33m68 0h5m8 0h6m8 0h4" stroke-width="4"/>
+</g></g>
+<text class="project" x="28" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="45" letter-spacing="-1.7" font-weight="bold" fill="#fcf8f4">XMON Live Network</text>
+<text class="language" x="31" y="284" font-family="Consolas, monospace" xml:space="preserve" letter-spacing="2.7" font-weight="bold" font-size="19.5" fill="#ffbc96">WINDOWS   /   C#</text>
+<path class="corner" d="m563 267 37-37m-28 0h28v28" stroke="#ffbc96" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none"/>
+</svg>
