@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" role="img" aria-labelledby="title desc">
-<title id="title">Contribution skyline · Sep – Dec 2026</title>
+<title id="title">Contribution skyline · Sep 2026 – Jan 2027</title>
 <desc id="desc">203 contributions on 28 active days in 16 calendar weeks. Each tower represents a day. Height increases with the square root of the daily count.</desc>
 <defs>
 <clipPath id="frame"><rect width="1440" height="500" rx="26"/></clipPath>
@@ -416,7 +416,7 @@
 <rect x="1430" y="368" width="4" height="4" fill="#e69785"/>
 <path fill="#111730" d="M0 340L1440 252V500H0Z"/>
 <text x="48" y="66" fill="#fff6ee" font-size="43" font-weight="700" letter-spacing="-1.5">Contribution skyline</text>
-<text x="50" y="110" font-size="26" fill="#decde6">Sep – Dec 2026   ·   16 weeks</text>
+<text x="50" y="110" font-size="26" fill="#decde6">Sep 2026 – Jan 2027   ·   16 weeks</text>
 <polygon points="66,272 1042,160 1357,279 381,391" fill="#10132c" />
 <polygon points="381,391 1357,279 1357,322 381,434" fill="url(#front)" />
 <polygon points="66,272 381,391 381,434 66,315" fill="#151936" />
